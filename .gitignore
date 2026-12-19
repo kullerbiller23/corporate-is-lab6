@@ -26,3 +26,7 @@ Thumbs.db
 
 # Tool caches
 .ruff_cache/
+
+# Test/coverage reports
+.coverage
+htmlcov/
